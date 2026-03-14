@@ -1,0 +1,501 @@
+/* =============================================
+   UNIVERSITAS MUHAMMADIYAH SUMATERA UTARA — STYLE.CSS
+   Versi Upgrade Tampilan
+   ============================================= */
+
+/* CSS VARIABLES */
+:root {
+  --hijau-tua: #0b572d;
+  --hijau-muda: #22c55e;
+  --hijau-terang: #86efac;
+  --putih: #ffffff;
+  --abu-gelap: #1e293b;
+  --abu-muda: #64748b;
+  --bg-section: #f0fdf4;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Segoe UI',Arial,sans-serif;
+background-color:var(--putih);
+color:var(--abu-gelap);
+line-height:1.6;
+}
+
+/* =============================================
+   NAVBAR
+   ============================================= */
+
+#navbar{
+position:sticky;
+top:0;
+z-index:1000;
+background-color:var(--hijau-tua);
+box-shadow:var(--shadow);
+backdrop-filter:blur(10px);
+transition:all .3s ease;
+}
+
+.navbar-container{
+display:flex;
+align-items:center;
+justify-content:space-between;
+max-width:1200px;
+margin:auto;
+padding:16px 24px;
+}
+
+.navbar-logo{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.logo-bulat{
+width:52px;
+height:52px;
+background:white;
+color:var(--hijau-tua);
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+}
+
+.logo-teks{
+display:flex;
+flex-direction:column;
+}
+
+.logo-nama{
+color:white;
+font-weight:bold;
+font-size:15px;
+}
+
+.logo-sub{
+color:var(--hijau-terang);
+font-size:11px;
+}
+
+.navbar-menu{
+display:flex;
+gap:28px;
+}
+
+.menu-link{
+color:white;
+text-decoration:none;
+font-size:14px;
+font-weight:500;
+border-bottom:2px solid transparent;
+transition:.3s;
+}
+
+.menu-link:hover{
+border-bottom:2px solid var(--hijau-terang);
+}
+
+.tombol-dark{
+background:transparent;
+border:2px solid var(--hijau-terang);
+color:var(--hijau-terang);
+padding:8px 16px;
+border-radius:20px;
+cursor:pointer;
+}
+
+/* =============================================
+   HERO SECTION (UPGRADE)
+   ============================================= */
+
+#hero{
+min-height:90vh;
+background:
+linear-gradient(rgba(11,87,45,0.85),rgba(11,87,45,0.85)),
+url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.hero-overlay{
+width:100%;
+padding:80px 24px;
+}
+
+.hero-konten{
+max-width:800px;
+margin:auto;
+text-align:center;
+animation:fadeUp 1.2s ease;
+}
+
+.hero-label{
+color:var(--hijau-terang);
+letter-spacing:3px;
+margin-bottom:16px;
+}
+
+.hero-judul{
+color:white;
+font-size:52px;
+font-weight:800;
+margin-bottom:24px;
+}
+
+.hero-sub{
+color:rgba(255,255,255,.9);
+font-size:18px;
+margin-bottom:40px;
+}
+
+.hero-tombol-grup{
+display:flex;
+gap:16px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+/* TOMBOL MODERN */
+
+.tombol-utama{
+background:linear-gradient(135deg,#22c55e,#16a34a);
+color:white;
+padding:14px 32px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.tombol-utama:hover{
+transform:scale(1.05);
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.tombol-outline{
+border:2px solid white;
+color:white;
+padding:14px 32px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* =============================================
+   STATISTIK
+   ============================================= */
+
+#statistik{
+background:var(--hijau-tua);
+padding:60px 24px;
+}
+
+.statistik-container{
+display:flex;
+justify-content:space-around;
+max-width:1200px;
+margin:auto;
+flex-wrap:wrap;
+gap:40px;
+}
+
+.stat-item{
+text-align:center;
+color:white;
+}
+
+.stat-angka{
+font-size:56px;
+font-weight:800;
+color:var(--hijau-terang);
+}
+
+.stat-label{
+font-size:15px;
+margin-top:8px;
+}
+
+/* =============================================
+   SECTION WRAPPER
+   ============================================= */
+
+.section-wrapper{
+max-width:1200px;
+margin:auto;
+padding:80px 24px;
+}
+
+.section-header{
+text-align:center;
+margin-bottom:56px;
+}
+
+.section-judul{
+font-size:36px;
+font-weight:800;
+margin-bottom:12px;
+}
+
+.section-sub{
+color:var(--abu-muda);
+}
+
+/* =============================================
+   PROGRAM STUDI
+   ============================================= */
+
+#program{
+background:var(--bg-section);
+}
+
+.program-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:28px;
+}
+
+.program-kartu{
+background:white;
+border-radius:12px;
+padding:36px 28px;
+box-shadow:var(--shadow);
+transition:.4s;
+}
+
+.program-kartu:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 15px 40px rgba(0,0,0,.2);
+}
+
+.program-kartu.unggulan{
+background:var(--hijau-tua);
+color:white;
+}
+
+.kartu-ikon{
+font-size:40px;
+margin-bottom:16px;
+}
+
+.kartu-judul{
+font-size:20px;
+font-weight:700;
+margin-bottom:12px;
+}
+
+.kartu-deskripsi{
+font-size:14px;
+margin-bottom:20px;
+}
+
+.kartu-link{
+color:var(--hijau-muda);
+text-decoration:none;
+font-weight:600;
+}
+
+/* =============================================
+   BERITA
+   ============================================= */
+
+.berita-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:28px;
+}
+
+.berita-kartu{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:var(--shadow);
+transition:.4s;
+}
+
+.berita-kartu:hover{
+transform:translateY(-8px) scale(1.03);
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.berita-gambar{
+background:var(--bg-section);
+height:160px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:56px;
+}
+
+.berita-isi{
+padding:20px;
+}
+
+.berita-judul{
+font-weight:700;
+margin:8px 0 12px;
+}
+
+/* =============================================
+   SAMBUTAN REKTOR
+   ============================================= */
+
+.sambutan-container{
+display:flex;
+gap:60px;
+align-items:center;
+}
+
+.foto-rektor{
+width:220px;
+height:220px;
+border-radius:50%;
+overflow:hidden;
+border:4px solid var(--hijau-muda);
+}
+
+.foto-rektor-img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.sambutan-nama{
+font-size:24px;
+font-weight:800;
+margin-bottom:20px;
+}
+
+/* =============================================
+   FOOTER
+   ============================================= */
+
+#footer{
+background:var(--abu-gelap);
+color:white;
+}
+
+.footer-container{
+display:grid;
+grid-template-columns:2fr 1fr 1fr 1fr;
+gap:48px;
+max-width:1200px;
+margin:auto;
+padding:60px 24px 40px;
+}
+
+.footer-logo{
+width:56px;
+height:56px;
+background:var(--hijau-muda);
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+margin-bottom:16px;
+}
+
+.footer-link{
+display:block;
+color:rgba(255,255,255,.7);
+text-decoration:none;
+margin-bottom:10px;
+}
+
+.footer-link:hover{
+color:var(--hijau-terang);
+}
+
+.footer-bawah{
+text-align:center;
+padding:20px;
+border-top:1px solid rgba(255,255,255,.1);
+}
+
+/* =============================================
+   ANIMASI HERO
+   ============================================= */
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+
+@media(max-width:768px){
+
+.program-grid,
+.berita-grid{
+grid-template-columns:1fr;
+}
+
+.sambutan-container{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-judul{
+font-size:32px;
+}
+
+}/* =====================================
+DARK MODE
+===================================== */
+
+body.dark-mode{
+background:#121212;
+color:#ffffff;
+}
+
+/* Navbar */
+body.dark-mode #navbar{
+background:#1a1a1a;
+}
+
+/* Program kartu */
+body.dark-mode .program-kartu{
+background:#1f1f1f;
+color:white;
+}
+
+/* Berita kartu */
+body.dark-mode .berita-kartu{
+background:#1f1f1f;
+color:white;
+}
+
+/* Footer */
+body.dark-mode #footer{
+background:#0d0d0d;
+}
+
+/* Link */
+body.dark-mode a{
+color:#7dd3fc;
+}
